@@ -1,6 +1,6 @@
 # c-console-games-and-algorithms
 
-Collection of C programs from my introductory programming course at CECyT No.3 – IPN (2019), covering sorting algorithms, classical ciphers and console games. Everything runs in a terminal, no external libraries.
+Collection of C programs from my introductory programming course at UPIITA – IPN (2020), covering sorting algorithms, classical ciphers and console games. Everything runs in a terminal, no external libraries.
 
 ---
 
